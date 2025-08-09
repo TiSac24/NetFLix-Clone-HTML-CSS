@@ -1,0 +1,319 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color:black;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    overflow-x: hidden;
+    
+}
+
+.main{
+    background-image:url(assets/images/NetBG.jpg) ;
+    height: 75vh;    
+    position: relative;
+}
+
+.box{
+    background-color: black;
+    height: 75vh;
+    width: 100vw;
+    opacity: 0.6;
+    position: absolute;
+    top:0; 
+}
+
+nav{
+    max-width: 70vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    .NT{
+        position: relative;
+        margin-top: 20px;
+        z-index: 10;
+    }
+}
+
+button.SI{
+        background-color: red;
+        border: none;
+        color: aliceblue;
+        height: 30px;
+        width: 70px;
+        border-radius:5px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-align: center;
+        font-weight: bold;
+        margin-left: 10px;
+}
+
+button.SI:hover{
+    background-color: rgb(185, 4, 4);
+    cursor: pointer;
+}
+
+button.Lang{
+    background-color: black;
+    border: 1px solid white;
+    color: aliceblue;
+    height: 30px;
+    width: 70px;
+    border-radius: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+.btns{
+    position: relative;
+    z-index: 10;
+}
+
+.content{
+    h1{
+        font-size: 55px;
+        color: white;
+    }
+    h4{
+        font-size: 20px;
+        color: white;
+    }
+    h5{
+        font-size: 15px;
+        color: white;
+        margin-top: 15px;
+        margin-bottom: 10px;
+    }
+}
+
+.content{
+    max-width:45vw;
+    margin: auto;
+    text-align: center;
+    margin-top: 80px;
+    position: relative;
+    z-index: 10;
+    font-family: Poppins;
+}
+
+.email{
+    color: white;
+    background-color: rgb(27, 27, 27);
+    opacity: 0.8;
+    border: 1px solid rgb(184, 184, 184);
+    height: 55px;
+    width: 400px;
+    margin-right: 10px;
+    border-radius: 7px;
+}
+
+.GS{
+    background-color: rgb(217, 10, 10);
+    height: 55px;
+    color: white;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 22px;
+    width: 220px;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    padding-bottom: 10px;
+    padding-right: 20px;
+}
+
+.GS:hover{
+    background-color: rgb(187, 5, 5);
+    cursor: pointer;
+}
+
+.separation{
+    height: 3px;
+    background-color: rgb(106, 104, 104);
+}
+
+.main2{
+    width: 63vw;
+    margin: auto;
+    height: 60vh;
+    color: aliceblue;
+    font-family: Poppins;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .imgandvid1{
+        position: relative;
+        img{
+            position: relative;
+            z-index: 10;
+        }
+        video{
+            
+            position: absolute;
+            right: 67px;
+            top: 76px;
+
+        }
+    }
+}
+
+.main3{
+    width: 70vw;
+    margin: auto;
+    height: 60vh;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Poppins;
+}
+
+.main4{
+    width: 65vw;
+    margin: auto;
+    height: 60vh;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    font-family: Poppins;
+    
+    .imgandvid3{
+        position: relative;
+        img{
+            position: relative;
+            z-index: 2;
+        }
+        video{
+            position: absolute;
+            left: 86px;
+            top: 30px;
+        }
+    }   
+}
+
+.main5{
+    width: 65vw;
+    margin: auto;
+    height: 60vh;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Poppins;
+    .text4{
+        margin-left: 70px;
+    }
+}
+
+.FAQs{
+    color: aliceblue;
+    font-family: Poppins;
+    text-align: center;
+    width: 80vw;
+    margin: auto;
+    h1{
+        margin-top: 20px;
+    }
+    ul li{
+        list-style-type: none;
+        margin-left: 18px;
+    }
+}
+.Ques{
+    background-color: rgb(74, 73, 73);
+    height: 70px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 500;
+    img{
+        position: fixed;
+        left: 20px;
+    }
+}
+.Ques:hover{
+    background-color: rgb(96, 95, 95);
+    transition-duration: 1s;
+}
+.subs{
+    margin-top: 70px;
+    h4{
+        font-weight: 500;
+        margin-bottom: 20px;
+    }
+}
+
+.foot{
+    height: 45vh;
+    .lists{
+        display: flex;
+        flex-direction: row;
+        /* align-items: center; */
+        justify-content: space-evenly;
+    }
+    h5{
+        color: grey;
+        font-size: 16px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-weight: 500;
+        margin-left: 100px;
+        margin-top: 50px;
+    }
+    a{
+        color: grey;
+    }
+    .row1{
+        margin-top: 30px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        li{
+            list-style-type: none;
+            margin-bottom: 25px;
+        }
+    } 
+    .row2{
+        margin-top: 30px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-left: 100px;
+        li{
+            list-style-type: none;
+            margin-bottom: 25px;
+        }
+    }
+    .row3{
+        margin-top: 30px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-left: 100px;
+        li{
+            list-style-type: none;
+            margin-bottom: 25px;
+        }
+    }
+    .row4{
+        margin-top: 30px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-left: 100px;
+        li{
+            list-style-type: none;
+            margin-bottom: 25px;
+        }
+    }
+}
+
+.end{
+    margin-top: 50px;
+    margin-left: 120px;
+    color: gray;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1em;
+    font-weight: 500;
+}
+
